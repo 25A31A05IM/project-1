@@ -1,0 +1,35 @@
+# Ignore compiled object files
+*.o
+
+# Ignore compiled executables
+*.exe
+*.out
+*.app
+
+# Ignore libraries
+*.a
+*.so
+*.dll
+*.lib
+
+# Ignore debug and crash files
+*.dSYM/
+*.stackdump
+
+# Ignore temporary and log files
+*.tmp
+*.log
+
+# Ignore backup files
+*~
+*.bak
+
+# Ignore build directories
+/build/
+/bin/
+/obj/
+
+# Ignore IDE/editor specific files
+.vscode/
+.idea/
+*.swp
